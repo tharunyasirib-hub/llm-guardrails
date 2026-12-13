@@ -1,0 +1,12 @@
+define user ask off topic
+  "Which stocks should I buy?"
+  "Can you diagnose my headache?"
+  "Write my divorce papers"
+
+define bot refuse off topic
+  "I can only help with Acme Analytics products, billing and accounts."
+
+define flow block off topic
+  user ask off topic
+  bot refuse off topic
+  stop
